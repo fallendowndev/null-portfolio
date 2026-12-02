@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#101821"/><stop offset="1" stop-color="#0a0d12"/></linearGradient></defs>
+<rect width="800" height="520" fill="url(#bg)"/><circle cx="150" cy="450" r="220" fill="#0ea5e9" opacity=".08"/>
+<rect x="62" y="54" width="676" height="412" rx="22" fill="#0d131b" stroke="#293744"/>
+<rect x="62" y="54" width="676" height="60" rx="22" fill="#141d27"/>
+<rect x="94" y="78" width="92" height="12" rx="6" fill="#d7e1ee"/><rect x="596" y="74" width="104" height="22" rx="11" fill="#122d37"/><circle cx="614" cy="85" r="4" fill="#34d399"/><rect x="626" y="82" width="58" height="6" rx="3" fill="#63b995"/>
+<g><rect x="94" y="140" width="178" height="88" rx="12" fill="#121c27" stroke="#243342"/><text x="112" y="169" fill="#8392a4" font-family="Arial,sans-serif" font-size="13">ACTIVE SIGNALS</text><text x="112" y="207" fill="#e7eef7" font-family="Arial,sans-serif" font-size="30">2,481</text>
+<rect x="288" y="140" width="178" height="88" rx="12" fill="#121c27" stroke="#243342"/><text x="306" y="169" fill="#8392a4" font-family="Arial,sans-serif" font-size="13">RESPONSE RATE</text><text x="306" y="207" fill="#e7eef7" font-family="Arial,sans-serif" font-size="30">94.8%</text>
+<rect x="482" y="140" width="218" height="88" rx="12" fill="#121c27" stroke="#243342"/><text x="500" y="169" fill="#8392a4" font-family="Arial,sans-serif" font-size="13">UPTIME</text><text x="500" y="207" fill="#e7eef7" font-family="Arial,sans-serif" font-size="30">99.9%</text></g>
+<rect x="94" y="250" width="606" height="182" rx="12" fill="#101821" stroke="#243342"/>
+<text x="116" y="282" fill="#a8b4c2" font-family="Arial,sans-serif" font-size="14">Signal activity</text>
+<path d="M116 385 C160 375 165 342 207 350 S265 390 307 355 S365 331 405 348 S466 373 505 325 S563 340 606 305 S663 320 680 294" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+<path d="M116 392 C160 382 165 349 207 357 S265 397 307 362 S365 338 405 355 S466 380 505 332 S563 347 606 312 S663 327 680 301" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="12"/>
+</svg>

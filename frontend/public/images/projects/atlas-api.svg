@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a25"/><stop offset="1" stop-color="#080b10"/></linearGradient></defs>
+<rect width="800" height="520" fill="url(#bg)"/>
+<circle cx="650" cy="120" r="190" fill="#2563eb" opacity=".12"/>
+<rect x="65" y="56" width="670" height="408" rx="22" fill="#0e131a" stroke="#293543"/>
+<rect x="65" y="56" width="670" height="52" rx="22" fill="#151d27"/>
+<circle cx="92" cy="82" r="5" fill="#ef4444"/><circle cx="111" cy="82" r="5" fill="#eab308"/><circle cx="130" cy="82" r="5" fill="#22c55e"/>
+<rect x="100" y="144" width="206" height="284" rx="12" fill="#111923" stroke="#253344"/>
+<text x="124" y="184" fill="#9aa9bd" font-family="Arial,sans-serif" font-size="16">API ROUTES</text>
+<rect x="124" y="211" width="55" height="24" rx="6" fill="#123d35"/><text x="136" y="228" fill="#52d6a0" font-family="Arial,sans-serif" font-size="12">GET</text><rect x="190" y="218" width="86" height="7" rx="3" fill="#506176"/>
+<rect x="124" y="255" width="55" height="24" rx="6" fill="#132b4f"/><text x="136" y="272" fill="#76a9ff" font-family="Arial,sans-serif" font-size="12">POST</text><rect x="190" y="263" width="72" height="7" rx="3" fill="#506176"/>
+<rect x="124" y="299" width="55" height="24" rx="6" fill="#123d35"/><text x="136" y="316" fill="#52d6a0" font-family="Arial,sans-serif" font-size="12">GET</text><rect x="190" y="307" width="96" height="7" rx="3" fill="#506176"/>
+<rect x="340" y="144" width="354" height="284" rx="12" fill="#0b1118" stroke="#253344"/>
+<text x="370" y="183" fill="#e1e8f0" font-family="Arial,sans-serif" font-size="18">Request flow</text>
+<rect x="370" y="207" width="294" height="54" rx="9" fill="#111d2a"/><circle cx="393" cy="234" r="7" fill="#3b82f6"/><rect x="412" y="230" width="110" height="8" rx="4" fill="#718096"/>
+<path d="M393 242v33" stroke="#35557d" stroke-width="2"/><rect x="370" y="278" width="294" height="54" rx="9" fill="#111d2a"/><circle cx="393" cy="305" r="7" fill="#22c55e"/><rect x="412" y="301" width="150" height="8" rx="4" fill="#718096"/>
+<rect x="370" y="349" width="130" height="42" rx="8" fill="#1d4ed8" opacity=".85"/><text x="395" y="376" fill="white" font-family="Arial,sans-serif" font-size="14">Deploy API</text>
+</svg>

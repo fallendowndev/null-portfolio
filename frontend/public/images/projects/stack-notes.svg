@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171523"/><stop offset="1" stop-color="#0b0d13"/></linearGradient></defs>
+<rect width="800" height="520" fill="url(#bg)"/><circle cx="675" cy="100" r="175" fill="#8b5cf6" opacity=".1"/>
+<rect x="66" y="56" width="668" height="408" rx="22" fill="#0f1119" stroke="#302c41"/>
+<rect x="66" y="56" width="176" height="408" rx="22" fill="#151621"/>
+<text x="94" y="100" fill="#f1efff" font-family="Arial,sans-serif" font-size="18">Stack Notes</text>
+<rect x="91" y="126" width="124" height="34" rx="8" fill="#28243a"/><text x="106" y="148" fill="#c6b5ff" font-family="Arial,sans-serif" font-size="12">All notes</text>
+<text x="102" y="195" fill="#7d7b90" font-family="Arial,sans-serif" font-size="12">PROJECTS</text>
+<text x="102" y="230" fill="#b1afc0" font-family="Arial,sans-serif" font-size="13">Portfolio refresh</text><text x="102" y="265" fill="#b1afc0" font-family="Arial,sans-serif" font-size="13">API patterns</text><text x="102" y="300" fill="#b1afc0" font-family="Arial,sans-serif" font-size="13">Ideas to explore</text>
+<text x="278" y="110" fill="#9b91c7" font-family="Arial,sans-serif" font-size="12">MONDAY, OCTOBER 21</text>
+<text x="278" y="154" fill="#f3f1fb" font-family="Arial,sans-serif" font-size="25">A place for good ideas</text>
+<rect x="278" y="180" width="372" height="8" rx="4" fill="#555168"/><rect x="278" y="200" width="344" height="8" rx="4" fill="#3d3b50"/>
+<rect x="278" y="232" width="396" height="118" rx="12" fill="#171824" stroke="#2e2c42"/>
+<rect x="300" y="255" width="122" height="8" rx="4" fill="#a78bfa"/><rect x="300" y="278" width="342" height="7" rx="3" fill="#626074"/><rect x="300" y="297" width="312" height="7" rx="3" fill="#49485b"/><rect x="300" y="316" width="266" height="7" rx="3" fill="#49485b"/>
+<rect x="278" y="372" width="92" height="28" rx="14" fill="#28243a"/><text x="294" y="391" fill="#c6b5ff" font-family="Arial,sans-serif" font-size="12"># ideas</text>
+</svg>

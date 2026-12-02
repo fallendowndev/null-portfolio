@@ -1,0 +1,153 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --animate-dash: dash 18s linear infinite;
+
+  @keyframes dash {
+    to {
+      stroke-dashoffset: -44;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: auto;
+}
+
+body {
+  scrollbar-width: auto;
+}
+
+@supports (scrollbar-color: #777b82 #171914) {
+  html,
+  body {
+    scrollbar-color: #777b82 #171914;
+  }
+}
+
+@supports selector(::-webkit-scrollbar) {
+  html,
+  body {
+    scrollbar-color: auto;
+  }
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+  background: #171914;
+  border-left: 1px solid #292c27;
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+  min-height: 48px;
+  border: 3px solid #171914;
+  border-radius: 999px;
+  background: #777b82;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover {
+  background: #a1a5ac;
+}
+
+@media (max-width: 640px) {
+  html,
+  body {
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+*::-webkit-scrollbar-button,
+*::-webkit-scrollbar-button:single-button,
+*::-webkit-scrollbar-button:vertical:decrement,
+*::-webkit-scrollbar-button:vertical:increment,
+*::-webkit-scrollbar-button:horizontal:decrement,
+*::-webkit-scrollbar-button:horizontal:increment {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.project-map svg path {
+  stroke: #bac1b2;
+  stroke-width: 1.15;
+  stroke-dasharray: 5 6;
+}
+
+.skill-network svg path {
+  stroke: #bac1b2;
+  stroke-width: 1.15;
+  stroke-dasharray: none;
+}
+
+.intro-grid-region {
+  --pointer-x: 50%;
+  --pointer-y: 50%;
+  position: relative;
+  isolation: isolate;
+}
+
+.intro-grid-region::before,
+.intro-grid-region::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.intro-grid-region::before {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 20px 20px;
+  opacity: 0.14;
+}
+
+.intro-grid-region::after {
+  background-image:
+    radial-gradient(circle 210px at var(--pointer-x) var(--pointer-y), rgba(255, 255, 255, 0.08), transparent 72%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.32) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.32) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
+  background-position: center, 20px 20px, 20px 20px;
+  opacity: 0;
+  transition: opacity 180ms ease-out;
+  -webkit-mask-image: radial-gradient(circle 210px at var(--pointer-x) var(--pointer-y), #000 0%, transparent 100%);
+  mask-image: radial-gradient(circle 210px at var(--pointer-x) var(--pointer-y), #000 0%, transparent 100%);
+}
+
+.intro-grid-region[data-active="true"]::after {
+  opacity: 0.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+}
+
+
+
+
+
+
