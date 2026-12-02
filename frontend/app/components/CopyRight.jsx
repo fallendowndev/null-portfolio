@@ -1,3 +1,3 @@
-﻿export default function CopyRight() {
-  return <span className="text-[11px]">© {new Date().getFullYear()} null. All rights reserved.</span>;
+export default function CopyRight() {
+  return <span className="text-[11px]">© {2026} null. All rights reserved.</span>;
 }
