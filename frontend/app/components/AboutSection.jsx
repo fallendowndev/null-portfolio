@@ -3,7 +3,7 @@ import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 export default function AboutSection() {
   return (
     <section className="relative z-10 w-full overflow-x-clip" id="about">
-      <div className="mx-auto grid w-[calc(100%-40px)] max-w-[1120px] gap-11 py-10 sm:w-[calc(100%-96px)] sm:grid-cols-[.88fr_1.12fr] sm:items-center sm:gap-[100px] sm:py-[76px] sm:pb-[86px]">
+      <div className="mx-auto grid w-[calc(100%-40px)] max-w-[1120px] gap-11 pb-10 pt-20 sm:w-[calc(100%-96px)] sm:grid-cols-[.88fr_1.12fr] sm:items-center sm:gap-[100px] sm:pb-[86px] sm:pt-[112px]">
         <div className="relative aspect-square w-full max-w-[340px] sm:h-[340px] sm:max-w-[340px]">
           <span aria-hidden="true" className="absolute -bottom-3 left-1/2 h-[3px] w-1/3 -translate-x-1/2 rounded-full bg-blue-500 shadow-[0_0_10px_rgba(59,130,246,0.55)]" />
           <div className="relative z-10 h-full w-full overflow-hidden rounded-2xl bg-[#252821]">
