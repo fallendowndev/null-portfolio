@@ -40,7 +40,7 @@ export default function Header() {
     <>
       <header
         id="home"
-        className="fixed left-1/2 top-0 z-50 flex h-[86px] w-[calc(100%-40px)] max-w-[1120px] -translate-x-1/2 items-center justify-between border-b border-white/20 bg-black sm:w-[calc(100%-96px)]"
+        className="fixed inset-x-0 top-0 z-50 mx-auto flex h-[86px] w-[calc(100%-40px)] max-w-[1120px] items-center justify-between border-b border-white/20 bg-black sm:w-[calc(100%-96px)]"
       >
         <a className="text-3xl font-bold tracking-[-0.07em]" href="#home" aria-label="null, home">
           null<span className="text-[#3b82f6]">.</span>
