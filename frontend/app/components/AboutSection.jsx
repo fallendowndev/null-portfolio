@@ -1,4 +1,4 @@
-
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 
 export default function AboutSection() {
   return (
@@ -26,6 +26,22 @@ export default function AboutSection() {
             <p className="max-w-[430px] text-[13px] leading-[1.85] text-[#aeb0a7]">
               Full-stack developer working across frontend and backend. I enjoy turning complex problems into clear interfaces, dependable APIs, and products people can use every day.
             </p>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <a
+                className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#3b82f6] px-5 text-sm font-medium text-white transition hover:bg-blue-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300"
+                href="#projects"
+              >
+                See my work
+                <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+              </a>
+              <a
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/20 px-5 text-sm font-medium text-[#e8e9e3] transition hover:border-white/40 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300"
+                href="#contact"
+              >
+                Get in touch
+                <ArrowDownRight aria-hidden="true" className="h-4 w-4" />
+              </a>
+            </div>
           </div>
 
         </div>
