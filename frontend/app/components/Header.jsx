@@ -40,7 +40,7 @@ export default function Header() {
     <>
       <header
         id="home"
-        className="relative z-50 mx-auto flex h-[86px] w-[calc(100%-40px)] max-w-[1120px] items-center justify-between border-b border-white/20 sm:w-[calc(100%-96px)]"
+        className="fixed left-1/2 top-0 z-50 flex h-[86px] w-[calc(100%-40px)] max-w-[1120px] -translate-x-1/2 items-center justify-between border-b border-white/20 bg-[#171914]/90 backdrop-blur-md sm:w-[calc(100%-96px)]"
       >
         <a className="text-3xl font-bold tracking-[-0.07em]" href="#home" aria-label="null, home">
           null<span className="text-[#3b82f6]">.</span>
@@ -92,7 +92,7 @@ export default function Header() {
               >
                 {links.map((link, index) => (
                   <motion.a
-                    className="flex items-baseline gap-4 border-b border-white/10 py-5 text-[clamp(30px,9vw,44px)] font-medium tracking-[-0.05em] transition-colors hover:text-blue-400"
+                    className="flex items-baseline gap-4 border-b border-white/10 py-5 text-[clamp(26px,7.5vw,38px)] font-medium tracking-[-0.05em] transition-colors hover:text-blue-400"
                     href={link.href}
                     key={link.href}
                     onClick={() => setMenuOpen(false)}
