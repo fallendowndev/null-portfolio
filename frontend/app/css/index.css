@@ -11,6 +11,11 @@
   }
 }
 
+#home {
+  position: fixed;
+  top: 0;
+}
+
 html {
   scroll-behavior: smooth;
   scrollbar-width: auto;
